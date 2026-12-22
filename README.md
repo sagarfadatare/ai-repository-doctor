@@ -1027,13 +1027,6 @@ git push origin feature/your-feature
 
 ---
 
-## 📄 License
-
-This project is intended to be distributed under the MIT License.
-
-Add a `LICENSE` file containing the MIT License before publishing under that license.
-
----
 
 ## 👨‍💻 Author
 
