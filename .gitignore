@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Application data
+data/
+*.log
+
+# Secrets
+*.pem
+*.key
